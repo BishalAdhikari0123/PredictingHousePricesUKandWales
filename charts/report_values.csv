@@ -1,0 +1,28 @@
+,0
+K_FOLDS,5
+N_ROWS,"822,654"
+N_COLS,10
+MODEL_ROWS,"50,000"
+N_DUPES,6209
+N_INVALID,5
+N_USABLE,"816,440"
+N_OUTLIERS,46050
+TARGET_MEAN,"373,395"
+TARGET_MEDIAN,"299,995"
+TARGET_STD,"377,082"
+NEW_FEATURES,"sale_month, sale_quarter, sale_weekday, sale_dayofyear, is_march_rush, after_1_april, is_flat, is_detached, is_leasehold, is_london, flat_in_london, new_build_in_london, postcode_area, postcode_outward_sales, district_sales, district_new_build_pct, district_flats_pct"
+N_FEATURES,24
+RFE_K,20
+RFE_TOTAL,28
+RFE_FEATURES,"new_build, after_1_april, is_flat, is_detached, is_leasehold, is_london, flat_in_london, district_new_build_pct"
+BEST_MODEL,Random Forest
+BEST_RMSE,"264,434"
+BEST_MAE,"103,734"
+BEST_R2,0.462
+BEST_MDAPE,19.5
+BASELINE_RMSE,"360,450"
+IMPROVEMENT,27
+RESIDUAL_SD,"263,056"
+TOP_FEATURES,"postcode_outward, tenure, district_flats_pct"
+SEGMENT_GAPS,"property_type: Semi-detached 73,538 to Detached 154,777; tenure: Freehold 103,483 to Leasehold 104,681; new_build: 1 87,096 to 0 104,881; is_london: 0 89,524 to 1 229,524"
+QUINTILE_NOTE,"mean error in the dearest quintile 200,647 pounds, cheapest -41,975 pounds"

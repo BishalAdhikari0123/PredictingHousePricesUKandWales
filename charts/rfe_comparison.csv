@@ -1,0 +1,6 @@
+Model,RMSE all features,RMSE with RFE (20),Better variant
+Multiple Linear Regression,235278.072,234946.234,RFE
+Ridge Regression,235281.669,234949.775,RFE
+Support Vector Regression,245736.112,242347.956,RFE
+Random Forest,225647.106,227396.037,All features
+Gradient Boosting,223947.016,226081.591,All features

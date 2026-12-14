@@ -1,0 +1,319 @@
+district,county,sales,p25_price_gbp,median_price_gbp,p75_price_gbp,new_build_pct,flats_pct
+Kensington And Chelsea,Greater London,1770,700000,1200000,2278750,4.9,78.9
+City Of Westminster,Greater London,2216,585000,900000,1700000,3.8,87.1
+City Of London,Greater London,161,624999,820000,1100000,5.6,99.4
+Camden,Greater London,2011,535000,785000,1296250,4.8,82.1
+Richmond Upon Thames,Greater London,2774,491665,725000,1136500,0.1,40.0
+Hammersmith And Fulham,Greater London,2330,513500,716000,1175000,7.4,73.0
+Elmbridge,Surrey,2253,450000,655000,1060000,3.7,26.5
+Islington,Greater London,2084,490000,655000,1038125,2.5,79.6
+Wandsworth,Greater London,5128,457275,650000,990000,5.7,69.1
+St Albans,Hertfordshire,2231,425000,620000,875000,4.8,25.5
+Hackney,Greater London,2313,450000,595000,820000,8.9,80.4
+Mole Valley,Surrey,1216,385000,585000,831250,0.5,20.6
+Barnet,Greater London,3653,407500,584250,850000,8.4,45.9
+Haringey,Greater London,2451,435000,575000,823750,4.8,58.8
+Hertsmere,Hertfordshire,1248,400000,561500,750000,1.4,24.6
+Waverley,Surrey,2086,395250,553750,810000,7.7,19.5
+Three Rivers,Hertfordshire,1191,412500,550000,785000,5.1,19.7
+Harrow,Greater London,1708,375712,550000,690000,4.6,35.4
+Brent,Greater London,2161,409000,550000,700000,13.6,60.0
+Merton,Greater London,2375,415000,550000,825750,0.6,40.4
+Kingston Upon Thames,Greater London,1978,405000,550000,790000,0.4,39.5
+Epsom And Ewell,Surrey,1120,380000,547500,725000,0.9,28.3
+Lambeth,Greater London,3846,403050,547000,770000,4.0,74.1
+Windsor And Maidenhead,Windsor And Maidenhead,2151,405000,546000,779250,6.8,26.0
+Isles Of Scilly,Isles Of Scilly,19,340000,545000,780000,0.0,21.1
+Southwark,Greater London,3160,400000,540000,800000,4.2,73.6
+Waltham Forest,Greater London,3009,405000,540000,700000,3.0,44.1
+Ealing,Greater London,2902,397250,532000,755000,4.9,50.4
+Bromley,Greater London,4502,382588,525000,720000,1.5,31.1
+Epping Forest,Essex,1927,390000,524000,742750,3.5,23.5
+Tandridge,Surrey,1250,392625,515000,735750,2.1,21.0
+Redbridge,Greater London,2286,377000,510000,665000,3.5,30.2
+Hillingdon,Greater London,2528,370000,510000,635000,3.6,29.5
+Guildford,Surrey,2090,380000,509500,725000,3.6,15.7
+Tower Hamlets,Greater London,2760,390000,500000,700000,16.9,90.8
+Brentwood,Essex,1416,379750,500000,720000,7.2,23.3
+Cambridge,Cambridgeshire,1383,385000,499950,680000,7.0,28.3
+Sevenoaks,Kent,1740,365000,495000,747338,3.7,16.6
+Wokingham,Wokingham,2687,382000,493000,650000,5.3,16.1
+Hounslow,Greater London,2177,370000,485000,650000,7.0,45.3
+Enfield,Greater London,2649,370000,480000,650000,2.2,33.0
+Uttlesford,Essex,1701,375000,475000,643000,22.3,8.1
+Surrey Heath,Surrey,1349,360000,475000,652500,4.6,19.1
+Lewisham,Greater London,3195,365000,470000,664000,1.6,54.8
+Reigate And Banstead,Surrey,2257,335000,470000,680000,1.9,28.8
+Greenwich,Greater London,2811,370000,465000,600000,8.7,51.9
+Spelthorne,Surrey,1396,342375,465000,575000,4.1,28.2
+Runnymede,Surrey,1181,350000,465000,590000,4.8,24.6
+Hart,Hampshire,1664,360000,465000,621004,5.8,17.2
+Buckinghamshire,Buckinghamshire,8189,337000,462000,670000,7.9,18.0
+Winchester,Hampshire,1963,340000,460000,665000,10.6,14.2
+South Oxfordshire,Oxfordshire,2344,350000,458725,652875,10.9,11.2
+Dacorum,Hertfordshire,2139,350000,458000,664000,1.1,21.1
+Sutton,Greater London,2454,320000,455000,610000,1.5,36.3
+Newham,Greater London,2056,370000,451990,548125,20.3,58.4
+Havering,Greater London,3265,375000,450000,555000,1.0,19.0
+East Hertfordshire,Hertfordshire,2541,338750,450000,610000,7.4,22.2
+Oxford,Oxfordshire,1431,360000,450000,655000,2.3,24.8
+Woking,Surrey,1512,325000,450000,650000,4.8,26.5
+Cotswold,Gloucestershire,1512,319750,450000,675000,3.6,9.7
+Mid Sussex,West Sussex,2683,335000,445000,590000,6.6,18.9
+Tunbridge Wells,Kent,1827,325000,445000,675000,5.5,24.8
+South Cambridgeshire,Cambridgeshire,2495,340000,444775,604250,12.5,7.9
+Broxbourne,Hertfordshire,1429,335000,435500,537500,5.6,22.8
+Horsham,West Sussex,2375,325000,435000,590000,2.7,19.3
+Welwyn Hatfield,Hertfordshire,1371,327000,430000,605000,6.1,23.6
+Chichester,West Sussex,1878,320000,430000,627500,7.7,14.3
+Bexley,Greater London,2974,345000,430000,525000,0.7,21.8
+North Hertfordshire,Hertfordshire,2158,315000,425500,610000,8.7,20.9
+Bracknell Forest,Bracknell Forest,1885,338000,425000,575000,8.8,18.8
+Croydon,Greater London,4023,325000,425000,560000,1.0,33.4
+East Hampshire,Hampshire,2054,316125,425000,625000,7.8,13.8
+Watford,Hertfordshire,1091,320000,420000,536000,5.5,37.7
+Tonbridge And Malling,Kent,2150,322125,418500,550000,7.8,14.5
+Brighton And Hove,Brighton And Hove,3903,310000,412500,580000,1.7,45.2
+Chelmsford,Essex,2777,318000,410000,545000,5.3,20.2
+Rochford,Essex,1546,350000,410000,500000,9.8,8.9
+West Oxfordshire,Oxfordshire,1783,315000,401000,575000,3.9,12.7
+Bath And North East Somerset,Bath And North East Somerset,2845,292000,400000,585000,2.2,20.0
+West Berkshire,West Berkshire,2490,310000,400000,545188,5.5,17.4
+Vale Of White Horse,Oxfordshire,2518,305000,400000,515000,18.0,12.2
+Maldon,Essex,1223,311250,395000,519000,12.4,7.0
+Slough,Slough,1025,280000,395000,475000,4.2,30.6
+Dartford,Kent,1690,304995,385500,476944,8.0,21.7
+Barking And Dagenham,Greater London,1378,325000,385000,440000,3.0,23.1
+New Forest,Hampshire,2816,295000,383475,540000,2.2,15.7
+Lewes,East Sussex,1690,299150,380000,505000,3.0,19.3
+Wealden,East Sussex,2748,300000,380000,515000,10.3,9.8
+Adur,West Sussex,998,300000,375000,469250,5.4,21.4
+Basingstoke And Deane,Hampshire,2735,292500,375000,500000,4.6,14.0
+Maidstone,Kent,2726,290125,372250,475000,8.5,12.6
+Gravesham,Kent,1250,298000,371000,455000,1.5,11.7
+Castle Point,Essex,1419,305000,370000,440500,2.1,9.9
+Trafford,Greater Manchester,3258,275000,370000,505000,2.8,16.9
+Stratford-On-Avon,Warwickshire,2561,278000,370000,515000,11.6,8.9
+Test Valley,Hampshire,1997,280000,368000,506000,5.1,13.7
+Central Bedfordshire,Central Bedfordshire,5321,292000,367500,465000,10.2,11.2
+Basildon,Essex,2671,300000,365000,475000,2.6,13.7
+Warwick,Warwickshire,2565,278000,362000,495000,10.5,18.2
+Cherwell,Oxfordshire,2496,280000,360000,461125,9.3,9.2
+South Hams,Devon,1707,275000,360000,515000,10.0,9.9
+Rushmoor,Hampshire,1430,265000,360000,450000,6.9,26.6
+Thurrock,Thurrock,2155,291000,356000,425000,1.7,19.7
+Rother,East Sussex,1421,260000,355000,500000,2.0,20.9
+Bedford,Bedford,2666,278000,352225,465000,16.4,11.8
+Reading,Reading,2083,275000,350000,450000,1.7,29.5
+Crawley,West Sussex,1271,281000,350000,418000,1.3,20.8
+Braintree,Essex,2586,280000,350000,450000,11.1,12.6
+Fareham,Hampshire,2019,280750,350000,445500,6.3,12.8
+Arun,West Sussex,3067,272500,350000,470000,11.2,17.2
+Ashford,Kent,1918,275000,350000,475000,5.4,10.2
+Milton Keynes,Milton Keynes,3618,262000,350000,455000,11.8,15.2
+Worthing,West Sussex,1792,250000,350000,448368,0.9,35.2
+City Of Bristol,City Of Bristol,6342,275000,350000,450000,1.7,30.8
+Dorset,Dorset,6778,255000,346375,465000,7.0,14.1
+Southend-On-Sea,Southend-On-Sea,2536,260000,345000,469250,0.6,31.0
+Eastleigh,Hampshire,2212,272000,345000,445000,6.1,15.1
+East Cambridgeshire,Cambridgeshire,1381,270000,345000,445000,9.9,4.8
+Bromsgrove,Worcestershire,1487,255000,345000,470000,3.5,9.1
+Stevenage,Hertfordshire,1047,300000,345000,410000,3.5,16.0
+Canterbury,Kent,2275,267500,345000,455600,7.9,16.4
+Rushcliffe,Nottinghamshire,2295,260000,342000,465000,15.3,6.2
+Rutland,Rutland,694,250000,340000,511250,8.1,5.2
+South Gloucestershire,South Gloucestershire,4534,276625,340000,434999,8.8,14.0
+Tewkesbury,Gloucestershire,1878,260250,338000,460000,13.8,6.6
+Harlow,Essex,1127,280000,337500,410000,3.4,21.0
+"Bournemouth, Christchurch And Poole","Bournemouth, Christchurch And Poole",5884,250000,336750,460000,0.8,33.7
+Malvern Hills,Worcestershire,1425,260000,335000,457500,18.8,6.6
+Babergh,Suffolk,1604,265000,335000,450276,13.7,5.2
+Harborough,Leicestershire,1938,260000,334998,464172,18.2,4.3
+Colchester,Essex,2980,261375,332500,425000,7.8,13.4
+Stroud,Gloucestershire,2071,260000,330000,460000,9.0,9.9
+Solihull,West Midlands,2997,235000,330000,470000,3.0,18.9
+East Devon,Devon,2662,250000,330000,484750,7.0,14.8
+Huntingdonshire,Cambridgeshire,3164,247500,325000,425000,10.6,8.6
+Wychavon,Worcestershire,1997,248000,325000,470000,4.1,7.8
+Cheltenham,Gloucestershire,2161,245000,325000,490000,2.4,24.7
+Wiltshire,Wiltshire,7995,245000,325000,445000,5.6,11.2
+Havant,Hampshire,1808,257875,322750,415000,5.0,12.7
+Folkestone And Hythe,Kent,1951,250000,320000,410000,6.9,21.6
+Mid Suffolk,Suffolk,2175,250000,320000,425000,20.6,3.5
+Derbyshire Dales,Derbyshire,1130,235000,320000,450000,5.8,6.9
+North Somerset,North Somerset,3990,241438,320000,435000,8.1,17.6
+Monmouthshire,Monmouthshire,1365,247500,316000,425000,5.9,6.2
+Luton,Luton,1794,260000,315000,370000,0.7,12.5
+Medway,Medway,3721,255000,315000,390000,3.2,11.0
+Lichfield,Staffordshire,1895,231250,312000,430000,7.0,11.8
+Stockport,Greater Manchester,4737,232500,310000,425000,2.1,11.0
+Swale,Kent,2391,250000,310000,400000,10.5,8.3
+Broadland,Norfolk,2538,250000,310000,385000,14.7,3.8
+York,York,2956,243000,307500,410000,4.8,14.1
+Rugby,Warwickshire,1963,235000,306000,411082,16.6,7.0
+Cheshire East,Cheshire East,7649,206250,304995,450000,9.4,8.0
+Exeter,Devon,1778,245000,301000,402750,6.6,17.2
+South Norfolk,Norfolk,2453,240000,300000,406000,12.1,4.9
+North Norfolk,Norfolk,1667,217500,300000,415000,1.9,9.4
+Teignbridge,Devon,2209,230000,300000,407000,6.7,10.7
+West Devon,Devon,974,220000,300000,420000,11.2,9.7
+West Northamptonshire,West Northamptonshire,6735,234498,300000,400000,10.6,8.2
+Herefordshire,Herefordshire,2819,220000,295000,419000,8.0,7.5
+South Staffordshire,Staffordshire,1578,232000,295000,390000,4.5,6.5
+North Devon,Devon,1566,220250,295000,385000,6.4,10.0
+Mid Devon,Devon,1220,225000,295000,395000,11.0,5.2
+Thanet,Kent,2239,225000,295000,391750,3.3,22.1
+Dover,Kent,1929,230000,295000,389500,10.5,10.8
+West Suffolk,Suffolk,2933,230000,291000,390000,8.8,8.1
+East Suffolk,Suffolk,4095,217500,290000,405000,7.8,6.1
+Tendring,Essex,2882,223250,290000,385000,15.2,10.0
+Cornwall,Cornwall,8865,215000,288000,400000,5.4,10.6
+Swindon,Swindon,3621,225000,285000,357500,8.0,12.9
+The Vale Of Glamorgan,The Vale Of Glamorgan,2068,210000,285000,410625,2.8,13.0
+Somerset,Somerset,9095,220000,285000,390000,5.7,9.5
+Ribble Valley,Lancashire,1204,198562,282933,400000,11.0,3.8
+Forest Of Dean,Gloucestershire,1222,220000,280000,390000,5.6,4.0
+Blaby,Leicestershire,1566,240000,280000,345000,4.3,3.5
+Torridge,Devon,1218,210000,280000,375000,13.1,7.2
+Charnwood,Leicestershire,2791,220000,280000,375000,10.7,5.9
+Hastings,East Sussex,1355,202625,280000,365000,2.6,31.6
+Oadby And Wigston,Leicestershire,769,235000,279950,354000,7.9,3.5
+North West Leicestershire,Leicestershire,2010,220000,277250,360000,20.3,2.3
+Shropshire,Shropshire,4791,209950,276000,382500,7.3,6.6
+Melton,Leicestershire,1079,217900,275000,385000,21.5,2.2
+Eastbourne,East Sussex,1632,210000,275000,355000,0.6,39.1
+Breckland,Norfolk,2338,210000,273798,360000,11.7,3.0
+North Yorkshire,North Yorkshire,10604,195000,273000,392624,8.0,10.2
+Cardiff,Cardiff,4683,200000,271950,378250,4.6,21.1
+North Warwickshire,Warwickshire,1066,200000,270000,355000,10.4,6.7
+Hinckley And Bosworth,Leicestershire,2065,210000,270000,360000,10.3,5.1
+King'S Lynn And West Norfolk,Norfolk,2393,209950,270000,355000,5.9,5.1
+North Northamptonshire,North Northamptonshire,5898,210000,265000,340000,14.5,5.7
+High Peak,Derbyshire,1529,200000,265000,360000,6.1,7.7
+Cheshire West And Chester,Cheshire West And Chester,5652,188000,264000,375000,4.7,9.6
+Isle Of Wight,Isle Of Wight,2254,190000,261000,360000,1.9,17.3
+Worcester,Worcestershire,1640,207000,260000,325250,0.6,13.7
+South Kesteven,Lincolnshire,2472,199838,260000,355000,7.4,5.3
+Redditch,Worcestershire,1205,199000,260000,338000,0.6,8.8
+South Derbyshire,Derbyshire,2088,199969,260000,340000,17.9,4.2
+Southampton,Southampton,2780,193500,260000,325000,1.0,31.8
+Wyre Forest,Worcestershire,1699,200000,260000,337125,9.8,6.3
+Stafford,Staffordshire,2221,196000,260000,345000,12.8,6.6
+Portsmouth,Portsmouth,2545,205000,260000,330000,0.7,25.1
+Gloucester,Gloucestershire,2024,200000,259950,324062,5.9,15.5
+Warrington,Warrington,3103,185000,258500,365872,3.5,9.2
+Manchester,Greater Manchester,5010,195000,255500,350000,7.1,38.6
+Gosport,Hampshire,1208,200000,255250,330000,0.6,22.7
+Bury,Greater Manchester,2513,186000,255000,325000,2.5,7.9
+Gedling,Nottinghamshire,2030,198000,255000,338875,9.2,6.1
+Broxtowe,Nottinghamshire,1749,200000,254000,330000,9.3,6.3
+Leeds,West Yorkshire,10475,185000,250000,348750,4.9,12.6
+North East Derbyshire,Derbyshire,1631,182348,250000,335000,12.6,2.6
+Powys,Powys,1572,177000,250000,340000,5.4,2.7
+Tamworth,Staffordshire,1226,198000,250000,321371,6.2,7.8
+Torbay,Torbay,2115,185000,250000,335000,2.3,23.9
+West Lancashire,Lancashire,1728,180000,248000,340000,10.4,5.5
+City Of Peterborough,City Of Peterborough,2527,192000,247000,320000,10.0,7.6
+Fylde,Lancashire,1512,174988,246250,348188,6.1,17.7
+Nuneaton And Bedworth,Warwickshire,2146,190000,245000,310000,14.8,6.2
+East Staffordshire,Staffordshire,2030,177624,245000,340000,11.1,4.7
+North Kesteven,Lincolnshire,2140,197500,245000,324250,10.7,1.9
+Dudley,West Midlands,3982,190000,245000,312000,3.8,7.9
+Leicester,Leicester,2389,188000,244000,297000,2.1,10.9
+Westmorland And Furness,Westmorland And Furness,3858,160000,240000,350000,5.2,10.0
+Salford,Greater Manchester,3678,186000,240000,310252,15.1,34.2
+Newark And Sherwood,Nottinghamshire,2224,175000,240000,330000,13.3,4.8
+Newport,Newport,2422,175000,240000,325000,10.5,8.7
+Birmingham,West Midlands,10118,188000,240000,318000,5.2,18.6
+South Holland,Lincolnshire,1702,180000,239748,305000,14.0,2.2
+Amber Valley,Derbyshire,2226,175000,237500,330000,12.8,2.6
+Ipswich,Suffolk,1587,190000,237500,295000,0.9,12.9
+West Lindsey,Lincolnshire,1779,170000,235000,335000,12.8,1.9
+Wrekin,Wrekin,2623,178000,235000,310000,15.7,4.2
+Fenland,Cambridgeshire,1686,187275,235000,301500,9.7,2.1
+Norwich,Norfolk,1916,177500,235000,300000,0.6,27.7
+Coventry,West Midlands,3804,183000,232500,295000,7.8,9.9
+Sefton,Merseyside,3980,170000,232000,315000,7.3,14.2
+Staffordshire Moorlands,Staffordshire,1641,174300,230000,312000,4.5,3.4
+East Riding Of Yorkshire,East Riding Of Yorkshire,6689,170000,230000,320000,13.5,5.2
+Cannock Chase,Staffordshire,1532,183000,230000,290000,1.0,6.1
+Walsall,West Midlands,2961,175000,229000,297000,2.1,9.9
+City Of Plymouth,City Of Plymouth,3940,175000,226000,295000,2.0,18.2
+South Ribble,Lancashire,2118,170000,225000,302688,10.8,3.6
+Pembrokeshire,Pembrokeshire,1773,160000,225000,310000,2.5,6.2
+Ceredigion,Ceredigion,888,174750,225000,307000,2.0,4.8
+Chorley,Lancashire,1854,171000,225000,322500,6.0,6.9
+Great Yarmouth,Norfolk,1528,166500,225000,300000,7.3,4.1
+Isle Of Anglesey,Isle Of Anglesey,867,161250,225000,317250,2.1,3.8
+Wolverhampton,West Midlands,2378,177000,222000,275000,2.2,10.0
+Wirral,Merseyside,4801,158000,222000,315000,1.4,12.5
+City Of Derby,City Of Derby,3210,170000,220000,290000,6.5,6.4
+Flintshire,Flintshire,2268,166969,220000,293250,4.8,3.3
+Tameside,Greater Manchester,3006,172500,220000,280000,2.7,6.4
+North Tyneside,Tyne And Wear,3305,150000,220000,325000,6.9,18.5
+Sheffield,South Yorkshire,6629,160000,220000,315000,3.4,12.9
+Sandwell,West Midlands,2789,180000,220000,262500,2.4,9.7
+Conwy,Conwy,1971,162975,218000,295000,1.6,13.1
+East Lindsey,Lincolnshire,2403,167500,218000,290000,13.9,2.6
+Erewash,Derbyshire,1733,170000,217000,275000,0.2,3.5
+Kirklees,West Yorkshire,5851,155000,215000,300000,5.1,4.9
+Oldham,Greater Manchester,2579,165000,215000,281000,3.6,4.5
+Bridgend,Bridgend,2079,160000,215000,290000,1.5,4.6
+Bassetlaw,Nottinghamshire,2063,160000,212500,295375,15.1,2.3
+Rochdale,Greater Manchester,2732,157000,212000,290000,5.7,5.9
+Bolton,Greater Manchester,3605,156000,210000,280000,5.9,8.0
+Swansea,Swansea,3091,150000,210000,310000,4.2,7.5
+Newcastle Upon Tyne,Tyne And Wear,3702,150000,210000,310000,11.2,21.1
+Boston,Lincolnshire,964,160724,210000,273488,11.3,2.4
+Northumberland,Northumberland,5625,143000,209000,325000,12.0,7.5
+Wakefield,West Yorkshire,4921,157500,207000,275000,6.2,4.6
+Wyre,Lancashire,2225,154000,205000,280000,9.4,5.9
+Lancaster,Lancashire,2110,155000,205000,285000,2.9,11.0
+Wrexham,Wrexham,1657,155000,202500,285000,4.6,5.8
+Ashfield,Nottinghamshire,2004,160000,202172,265000,12.1,2.0
+Knowsley,Merseyside,2002,150000,200500,274379,13.8,4.0
+Chesterfield,Derbyshire,1604,155000,200000,284995,8.5,5.4
+Carmarthenshire,Carmarthenshire,2443,148000,200000,280000,5.0,1.3
+Denbighshire,Denbighshire,1362,160000,200000,271506,1.2,4.2
+Torfaen,Torfaen,1190,157500,200000,272500,4.5,3.7
+Newcastle-Under-Lyme,Staffordshire,1740,150000,200000,280000,4.0,4.5
+Halton,Halton,1630,137250,200000,294500,7.7,5.9
+Preston,Lancashire,2259,138000,200000,285000,17.4,7.0
+Wigan,Greater Manchester,4795,154000,200000,265250,5.3,4.3
+City Of Nottingham,City Of Nottingham,2939,160000,200000,260000,1.3,12.5
+Calderdale,West Yorkshire,3216,140000,195000,280000,2.2,8.2
+Rotherham,South Yorkshire,3626,150000,195000,274712,10.9,4.1
+Mansfield,Nottinghamshire,1645,150000,195000,270000,7.6,3.7
+St Helens,Merseyside,2468,145000,195000,258000,6.5,4.3
+Gwynedd,Gwynedd,1572,139000,195000,280000,0.5,4.9
+Caerphilly,Caerphilly,2249,150000,194000,260000,4.4,1.7
+Rossendale,Lancashire,1200,145000,191000,285000,3.4,5.0
+Lincoln,Lincolnshire,1313,150000,190000,250000,0.9,10.1
+Bradford,West Yorkshire,6921,136000,189500,275000,3.7,7.3
+Bolsover,Derbyshire,1357,140000,185000,251745,12.3,0.9
+Liverpool,Merseyside,4891,136000,183000,275000,3.1,20.7
+Barnsley,South Yorkshire,3468,136000,182250,255000,7.8,3.4
+Stockton-On-Tees,Stockton-On-Tees,3070,132000,180000,265000,10.2,3.6
+Doncaster,South Yorkshire,4324,135000,180000,250000,5.0,3.1
+Darlington,Darlington,1808,132000,180000,267750,16.2,6.1
+North Lincolnshire,North Lincolnshire,2538,140000,179975,260000,5.1,0.9
+Cumberland,Cumberland,4738,123000,177600,265000,7.5,5.5
+Blackburn With Darwen,Blackburn With Darwen,2050,123625,172725,250000,15.7,4.8
+South Tyneside,Tyne And Wear,1769,120000,170000,238500,3.5,14.9
+Redcar And Cleveland,Redcar And Cleveland,2000,123000,168748,230000,9.0,3.8
+Gateshead,Tyne And Wear,2692,123875,167000,240000,5.6,14.0
+North East Lincolnshire,North East Lincolnshire,2435,117000,166000,234950,10.4,3.6
+Neath Port Talbot,Neath Port Talbot,1874,127000,165500,225000,1.4,1.5
+Rhondda Cynon Taff,Rhondda Cynon Taff,3119,120000,165000,245000,5.5,2.1
+Stoke-On-Trent,Stoke-On-Trent,3043,122500,161000,210000,3.6,3.4
+Sunderland,Tyne And Wear,3480,112900,160000,236000,10.4,7.0
+Hartlepool,Hartlepool,1472,100000,160000,245000,15.4,3.4
+Middlesbrough,Middlesbrough,1795,105000,158000,220000,6.3,4.8
+Merthyr Tydfil,Merthyr Tydfil,655,115000,150000,217000,3.7,2.1
+County Durham,County Durham,8139,95000,149950,225000,9.1,3.0
+Pendle,Lancashire,1483,100000,148000,220000,1.4,2.6
+City Of Kingston Upon Hull,City Of Kingston Upon Hull,3045,110000,144000,187500,8.1,5.5
+Hyndburn,Lancashire,1198,99950,142000,191875,0.8,1.4
+Blaenau Gwent,Blaenau Gwent,802,112625,140750,199999,3.5,2.1
+Burnley,Lancashire,1438,88000,137750,200000,3.4,3.0
+Blackpool,Blackpool,2115,107000,137750,177000,0.6,9.3
