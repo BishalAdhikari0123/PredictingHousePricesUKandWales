@@ -1,6 +1,4 @@
 Model,Variant,CV RMSE before,CV RMSE after tuning,Best parameters
 Multiple Linear Regression,RFE,234946.234,238687.112,{'fit_intercept': False}
-Ridge Regression,RFE,234949.775,238687.449,{'alpha': 0.1}
-Support Vector Regression,RFE,242347.956,230414.567,"{'C': 100, 'epsilon': 0.1, 'gamma': 0.01}"
 Random Forest,All features,225647.106,230188.248,"{'max_depth': 10, 'min_samples_leaf': 2}"
 Gradient Boosting,All features,223947.016,231071.842,"{'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 15}"
